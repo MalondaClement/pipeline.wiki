@@ -13,7 +13,7 @@
         * 📄 learner.py
         * 📄 tunnel.py
         * 📄 utils.py
-    * 📁 [models](myLib/README.md)/
+    * 📁 [models](Models.md)/
         * 📁 configs/
             * 📄 DenseASPP121.py
             * 📄 DenseASPP161.py
