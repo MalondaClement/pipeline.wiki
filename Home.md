@@ -3,24 +3,24 @@
 ## Pipeline architecture
 
 * 📁 pipeline/
-    * 📁 helpers/
+    * 📁 [helpers](https://github.com/MalondaClement/pipeline/wiki/Models)/
         * 📄 ARGS.py
         * 📄 helpers.py
         * 📄 labels.py
-    * 📁 learning/
+    * 📁 [learning](https://github.com/MalondaClement/pipeline/wiki/Models)/
         * 📄 cityscapes.py
         * 📄 minicity.py
         * 📄 learner.py
         * 📄 tunnel.py
         * 📄 utils.py
-    * 📁 [models](Models.md)/
+    * 📁 [models](https://github.com/MalondaClement/pipeline/wiki/Models)/
         * 📁 configs/
             * 📄 DenseASPP121.py
             * 📄 DenseASPP161.py
             * 📄 DenseASPP169.py
             * 📄 DenseASPP201.py
             * 📄 MobileNetDenseASPP.py
-        * 📄 DenseASPP.py
-        * 📄 MobileNetDenseASPP.py
-        * 📄 UNet.py
+        * 📄 [DenseASPP.py](https://github.com/MalondaClement/pipeline/wiki/Models#denseaspp)
+        * 📄 [MobileNetDenseASPP.py](https://github.com/MalondaClement/pipeline/wiki/Models#mobilenetdenseaspp)
+        * 📄 [UNet.py](https://github.com/MalondaClement/pipeline/wiki/Models#unet)
         * 📄 utils.py
