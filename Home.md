@@ -3,11 +3,11 @@
 ## Pipeline architecture
 
 * 📁 pipeline/
-    * 📁 [helpers](https://github.com/MalondaClement/pipeline/wiki/Models)/
+    * 📁 [helpers](https://github.com/MalondaClement/pipeline/wiki/Helpers)/
         * 📄 ARGS.py
         * 📄 helpers.py
         * 📄 labels.py
-    * 📁 [learning](https://github.com/MalondaClement/pipeline/wiki/Models)/
+    * 📁 [learning](https://github.com/MalondaClement/pipeline/wiki/Learning)/
         * 📄 cityscapes.py
         * 📄 minicity.py
         * 📄 learner.py
