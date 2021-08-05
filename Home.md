@@ -3,15 +3,16 @@
 ## Pipeline architecture
 
 * 📁 pipeline/
+    * 📁 [datasets](https://github.com/MalondaClement/pipeline/wiki/Datasets)/
+        * 📄 cityscapes.py
+        * 📄 minicity.py
+        * 📄 tunnel.py
     * 📁 [helpers](https://github.com/MalondaClement/pipeline/wiki/Helpers)/
         * 📄 ARGS.py
         * 📄 helpers.py
         * 📄 labels.py
     * 📁 [learning](https://github.com/MalondaClement/pipeline/wiki/Learning)/
-        * 📄 cityscapes.py
-        * 📄 minicity.py
         * 📄 learner.py
-        * 📄 tunnel.py
         * 📄 utils.py
     * 📁 [models](https://github.com/MalondaClement/pipeline/wiki/Models)/
         * 📁 configs/
