@@ -4,9 +4,9 @@
 
 * 📁 pipeline/
     * 📁 [datasets](https://github.com/MalondaClement/pipeline/wiki/Datasets)/
-        * 📄 cityscapes.py
-        * 📄 minicity.py
-        * 📄 tunnel.py
+        * 📄 [cityscapes.py](https://github.com/MalondaClement/pipeline/wiki/Datasets#cityscapes-)
+        * 📄 [minicity.py](https://github.com/MalondaClement/pipeline/wiki/Datasets#minicity-)
+        * 📄 [tunnel.py](https://github.com/MalondaClement/pipeline/wiki/Datasets#tunnel-)
     * 📁 [helpers](https://github.com/MalondaClement/pipeline/wiki/Helpers)/
         * 📄 ARGS.py
         * 📄 helpers.py
