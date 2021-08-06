@@ -8,12 +8,12 @@
         * 📄 [minicity.py](https://github.com/MalondaClement/pipeline/wiki/Datasets#minicity-)
         * 📄 [tunnel.py](https://github.com/MalondaClement/pipeline/wiki/Datasets#tunnel-)
     * 📁 [helpers](https://github.com/MalondaClement/pipeline/wiki/Helpers)/
-        * 📄 ARGS.py
+        * 📄 [ARGS.py](https://github.com/MalondaClement/pipeline/wiki/Helpers#args)
         * 📄 helpers.py
         * 📄 labels.py
     * 📁 [learning](https://github.com/MalondaClement/pipeline/wiki/Learning)/
-        * 📄 learner.py
-        * 📄 utils.py
+        * 📄 [learner.py](https://github.com/MalondaClement/pipeline/wiki/Learning#learner-)
+        * 📄 [utils.py](https://github.com/MalondaClement/pipeline/wiki/Learning#utils-)
     * 📁 [models](https://github.com/MalondaClement/pipeline/wiki/Models)/
         * 📁 configs/
             * 📄 DenseASPP121.py
