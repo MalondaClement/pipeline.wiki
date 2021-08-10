@@ -24,4 +24,4 @@
         * 📄 [DenseASPP.py](https://github.com/MalondaClement/pipeline/wiki/Models#denseaspp)
         * 📄 [MobileNetDenseASPP.py](https://github.com/MalondaClement/pipeline/wiki/Models#mobilenetdenseaspp)
         * 📄 [UNet.py](https://github.com/MalondaClement/pipeline/wiki/Models#unet)
-        * 📄 utils.py
+        * 📄 [utils.py](https://github.com/MalondaClement/pipeline/wiki/Models#utils-)
