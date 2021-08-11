@@ -8,9 +8,9 @@ class datasets.cityscapes.Cityscapes(self, root, split='train', labels_type="lab
 [[source](https://github.com/MalondaClement/pipeline/blob/master/datasets/cityscapes.py)]
 
 ##### Parameters
-* __root__ - Root directory of dataset where directory `leftImg8bit` and `gtFine` or `gtCoarse` are located.
-* __split__ - The image split to use, train, test or val if mode=”fine” otherwise train, train_extra or val.
-* __labels_type__ - (unused)
+* __root__ (`str`) - Root directory of dataset where directory `leftImg8bit` and `gtFine` or `gtCoarse` are located.
+* __split__ (`str`) - The image split to use, train, test or val if `mode="fine"` otherwise train, train_extra or val.
+* __labels_type__ (`str`) - (unused)
 * __transform__ - A function/transform that takes in a PIL image and returns a transformed version. E.g, transforms.RandomCrop
 * __target_transform__ - A function/transform that takes in the target and transforms it.
 * __transforms__ - A function/transform that takes input sample and its target as entry and returns a transformed version.
@@ -33,9 +33,9 @@ class datasets.minicity.MiniCity(self, root, split='train', labels_type="label",
 [[source](https://github.com/MalondaClement/pipeline/blob/master/datasets/minicity.py)]
 
 ##### Parameters
-* __root__ - Root directory of dataset where directory `leftImg8bit` and `gtFine` are located.
-* __split__ - The image split to use, train, test or val if mode=”fine” otherwise train, train_extra or val.
-* __labels_type__ - (unused)
+* __root__ (`str`) - Root directory of dataset where directory `leftImg8bit` and `gtFine` are located.
+* __split__ (`str`) - The image split to use, train, test or val if mode=”fine” otherwise train, train_extra or val.
+* __labels_type__ (`str`) - (unused)
 * __transform__ - A function/transform that takes in a PIL image and returns a transformed version. E.g, transforms.RandomCrop
 * __target_transform__ - A function/transform that takes in the target and transforms it.
 * __transforms__ - A function/transform that takes input sample and its target as entry and returns a transformed version.
@@ -58,9 +58,9 @@ class datasets.tunnel.Tunnel(self, root, split='train', labels_type="csv", trans
 [[source](https://github.com/MalondaClement/pipeline/blob/master/datasets/tunnel.py)]
 
 ##### Parameters
-* __root__ - Root directory of dataset where directory `images` and `jsons` or `csvs` are located.
-* __split__ - The image split to use, train, test or val (`images/train`, `images/test` and `images/val`).
-* __labels_type__ - Format used labels csv, json or label.
+* __root__ (`str`) - Root directory of dataset where directory `images` and `jsons` or `csvs` are located.
+* __split__ (`str`) - The image split to use, train, test or val (`images/train`, `images/test` and `images/val`).
+* __labels_type__ (`str`) - Format used labels csv, json or label.
 * __transform__ - A function/transform that takes in a PIL image and returns a transformed version. E.g, transforms.RandomCrop
 * __target_transform__ - A function/transform that takes in the target and transforms it.
 * __transforms__ - A function/transform that takes input sample and its target as entry and returns a transformed version.

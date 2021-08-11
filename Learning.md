@@ -6,15 +6,15 @@
 train_epoch(dataloader, model, criterion, optimizer, lr_scheduler, epoch, validClasses, void=-1, args=None)
 ```
 ##### Parameters
-* __dataloader__ - Dataloader with training data (`dataloaders["train"]`).
-* __model__ - Model return by `get_model` function.
+* __dataloader__ (`torch.utils.data.DataLoader`) - Dataloader with training data (`dataloaders["train"]`).
+* __model__ (`torch.nn.Module`) - Model return by `get_model` function.
 * __criterion__ - Loss function.
 * __optimizer__ - Optimizer used by function to update models parameters.
 * __lr_scheduler__ -
-* __epoch__ - Current epoch number.
-* __validClasses__ - List of all valid classes in the dataset.
+* __epoch__ (`int`) - Current epoch number.
+* __validClasses__ (`list`) - List of all valid classes in the dataset.
 * __void__ - Void class.
-* __args__ - Object with all arguments used during training.
+* __args__ (`helpers.ARGS.ARGS`) - Object with all arguments used during training.
 
 ##### Returns
 * (average loss, average accuracy)
@@ -26,16 +26,16 @@ train_epoch(dataloader, model, criterion, optimizer, lr_scheduler, epoch, validC
 validate_epoch(dataloader, model, criterion, epoch, classLabels, validClasses, void=-1, maskColors=None, folder='baseline_run', args=None)
 ```
 ##### Parameters
-* __dataloader__ - Dataloader with training data (`dataloaders["test"]` or `dataloaders["val"]`).
-* __model__ - Model return by `get_model` function.
+* __dataloader__ (`torch.utils.data.DataLoader`) - Dataloader with training data (`dataloaders["test"]` or `dataloaders["val"]`).
+* __model__ (`torch.nn.Module`) - Model return by `get_model` function.
 * __criterion__ - Loss function.
-* __epoch__ - Current epoch number.
-* __classLabels__ - List of all classes names.
-* __validClasses__ - List of all valid classes in the dataset.
+* __epoch__ (`int`) - Current epoch number.
+* __classLabels__ (`list`) - List of all classes names.
+* __validClasses__ (`list`) - List of all valid classes in the dataset.
 * __void__ - Void class.
-* __maskColors__ - Array of colors mask for each class.
-* __folder__ - Save path (unused).
-* __args__ - Object with all arguments used during training.
+* __maskColors__ (`numpy.array`) - Array of colors mask for each class.
+* __folder__ (`str`) - Save path (unused).
+* __args__ (`helpers.ARGS.ARGS`) - Object with all arguments used during training.
 
 ##### Returns
 * (average loss, average accuracy, miou)
@@ -49,8 +49,8 @@ validate_epoch(dataloader, model, criterion, epoch, classLabels, validClasses, v
 get_dataloader(dataset, args)
 ```
 ##### Parameters
-* __dataset__ - Dataset class (not an instance).
-* __args__ - Object with all arguments used during training.
+* __dataset__ (`class`)- Dataset class (not an instance).
+* __args__ (`helpers.ARGS.ARGS`) - Object with all arguments used during training.
 
 ##### Returns
 * Dictionary with dataloaders for train, test and val set.
