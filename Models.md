@@ -6,6 +6,7 @@
 * __Pytorch__ :
     * DeepLabV3_Resnet50;
     * DeepLabV3_Resnet101;
+    * DeepLabV3_MobileNetV3;
     * FCN_Resnet50;
     * FCN_Resnet101.
 * __External__ :

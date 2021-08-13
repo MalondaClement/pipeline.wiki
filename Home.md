@@ -1,5 +1,9 @@
 # Welcome to the pipeline wiki!
 
+<!-- ## Example page
+
+Some examples [here](https://github.com/MalondaClement/pipeline/wiki/Example) -->
+
 ## Pipeline architecture
 
 * 📁 pipeline/
