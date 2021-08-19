@@ -103,3 +103,15 @@ Private method used to read json file label when `labels_type` is `json`.
 __read_csv(self)
 ```
 Private method used to read json file label when `labels_type` is `csv`.
+
+#### Tunnel directories architecture
+
+```
+-── dataset
+    ├── images (all images are inside)
+    │   ├ train
+    │   └ test
+    ├── labels (create in the fonction if it not exists)
+    ├── jsons (dir with all json file )
+    └── csvs (dir with all csv file )
+```
